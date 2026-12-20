@@ -45,7 +45,7 @@ EDUCATION & CERTIFICATIONS
 CONNECT
 •Email: singhankit0648@gmail.com
 
-• LinkedIn: Add your LinkedIn profile URL
+• LinkedIn: https://www.linkedin.com/in/ankit-singh-009558258?utm_source=share_via&utm_content=profile&utm_medium=member_ios 
 • Email: singhankit0648@gmail.com
 
 ⸻
